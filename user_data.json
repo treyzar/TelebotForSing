@@ -1,0 +1,32 @@
+{
+    "users": {
+        "123456789": {
+            "favorite_genre": "Fantasy",
+            "favorite_movie": "The Lord of the Rings",
+            "preferences": [
+                "Adventure",
+                "Action"
+            ]
+        },
+        "8208609692": {
+            "favorite_genre": "боевик",
+            "favorite_movie": "бегущий по лезвию",
+            "preferences": "нет"
+        },
+        "1600823643": {
+            "favorite_genre": "драма",
+            "favorite_movie": "боевик",
+            "preferences": "Ьалсла"
+        },
+        "5136278137": {
+            "favorite_genre": "хоррор",
+            "favorite_movie": "зелёный слоник",
+            "preferences": "не"
+        },
+        "1055033620": {
+            "favorite_genre": "боевик",
+            "favorite_movie": "матрица",
+            "preferences": "нет"
+        }
+    }
+}
